@@ -4,3 +4,9 @@ tier = 4
 description = "Try SigmaOS from Windows (WSL/boot)"
 contracts = ['try-windows-installer', 'wubi-style-boot-loader', 'ntfs-loop-image-shim']
 upstream_inspirations = ['https://github.com/linuxmint/mint4win']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-windows-vm"
+date = "2026-12-08"
+note = "Generated scaffold stub (Plan/AssetRegistry placeholder); working implementation already exists in SigmaOS-windows-vm. Repo archived (reversible via unarchive)."
