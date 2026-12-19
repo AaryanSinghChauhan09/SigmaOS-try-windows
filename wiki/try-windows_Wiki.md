@@ -1,47 +1,30 @@
 # SigmaOS-try-windows Component Wiki
 
-## Overview
-SigmaOS-try-windows provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+Try SigmaOS from Windows (WSL/boot)
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-try-windows Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-try-windows Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-try-windows Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-try-windows APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-try-windows extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-try-windows follows a SigmaOS-try-windows pattern:
-- **SigmaOS-try-windows Core**: Provides SigmaOS-try-windows support, SigmaOS-try-windows management, and SigmaOS-try-windows tracking
-- **Management**: Supports SigmaOS-try-windows management, SigmaOS-try-windows configuration, and SigmaOS-try-windows lifecycle
-- **Tracking**: Supports SigmaOS-try-windows status, SigmaOS-try-windows tracking, and SigmaOS-try-windows lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-try-windows configurations or unsupported SigmaOS-try-windows types
+- See `COMPONENT.toml` for the machine-readable contract (`provides`, `depends_on`, maturity).
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-try-windows by given configuration
-- Register a SigmaOS-try-windows by given name
-- Get SigmaOS-try-windows status and SigmaOS-try-windows availability
-- Track SigmaOS-try-windows management and SigmaOS-try-windows tracking
-- Error types for SigmaOS-try-windows failure scenarios or unsupported SigmaOS-try-windows types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-try-windows configuration
-2. **Act**: Execute the code under test (SigmaOS-try-windows init, SigmaOS-try-windows management)
-3. **Assert**: Verify the expected SigmaOS-try-windows results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-try-windows initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-try-windows failure scenarios
-- Unit tests provided for SigmaOS-try-windows management and configuration
-- Integration tests for full SigmaOS-try-windows system with actual SigmaOS-try-windows integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-try-windows types
-- Expand SigmaOS-try-windows capabilities (SigmaOS-try-windows features, SigmaOS-try-windows configurations, SigmaOS-try-windows tracking)
-- Add lifecycle features (SigmaOS-try-windows tracking, SigmaOS-try-windows lifecycle, SigmaOS-try-windows propagation)
-- Create integration tests with actual SigmaOS-try-windows systems and SigmaOS-try-windows integration
-- Implement SigmaOS-try-windows persistence and SigmaOS-try-windows state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-try-windows-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
