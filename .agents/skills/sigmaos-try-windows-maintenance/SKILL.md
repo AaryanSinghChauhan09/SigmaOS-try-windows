@@ -1,6 +1,6 @@
 ---
 name: sigmaos-try-windows-maintenance
-description: Maintain SigmaOS-try-windows (system): Try SigmaOS from Windows (WSL/boot)
+description: "Maintain SigmaOS-try-windows (system): Try SigmaOS from Windows (WSL/boot)"
 ---
 
 # SigmaOS-try-windows Maintenance & Parity Skill
