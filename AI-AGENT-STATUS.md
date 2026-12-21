@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-try-windows
 - **Description:** Try SigmaOS from Windows (WSL/boot)
 - **Implementation:** Rust — 2 source file(s), ~158 LOC + 1 shell script(s), ~77 LOC
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -22,6 +22,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `implemented`
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
