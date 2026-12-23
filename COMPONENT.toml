@@ -12,4 +12,4 @@ date = "2026-12-08"
 note = "Generated scaffold stub (Plan/AssetRegistry placeholder); working implementation already exists in SigmaOS-windows-vm. Repo archived (reversible via unarchive)."
 
 [maturity]
-status = "Implemented"
+status = "Consolidated"
