@@ -5,7 +5,7 @@ description = "Try SigmaOS from Windows (WSL/boot)"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['try-windows-installer', 'wubi-style-boot-loader', 'ntfs-loop-image-shim']
-upstream_inspirations = ['https://github.com/linuxmint/mint4win']
+upstream = ["https://github.com/linuxmint/mint4win"]
 
 [consolidation]
 status = "consolidated"
